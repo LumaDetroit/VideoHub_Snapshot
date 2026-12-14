@@ -1,0 +1,43 @@
+VideoHub Snapshot 1.0 - FREEWARE LICENSE AND DISCLAIMER
+
+VideoHub Snapshot is freeware developed by Luma Detroit. You may use it free of charge and
+give unchanged copies to others free of charge. You may not sell it or include it in a
+product that is sold without written permission from Luma Detroit.
+
+NO WARRANTY. THE SOFTWARE IS PROVIDED "AS IS" AND "AS AVAILABLE", WITHOUT WARRANTY OF ANY
+KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE, ACCURACY AND NON-INFRINGEMENT. You use it entirely at
+your own risk.
+
+NO LIABILITY. TO THE FULLEST EXTENT PERMITTED BY LAW, LUMA DETROIT AND ITS OWNERS,
+DEVELOPERS AND CONTRIBUTORS SHALL NOT BE LIABLE FOR ANY CLAIM, LOSS OR DAMAGE OF ANY KIND,
+DIRECT, INDIRECT, INCIDENTAL, SPECIAL OR CONSEQUENTIAL, ARISING FROM OR CONNECTED WITH THE
+SOFTWARE OR ITS USE. This includes, without limitation, wrong, interrupted or lost video
+signals; black or incorrect pictures on air, on screens or on recorders; incorrect or lost
+router labels; lost or damaged preset files; interrupted, failed or cancelled broadcasts,
+performances, events or recordings; damage to equipment; and lost income, data or business.
+
+LIVE CONTROL. This software changes the routing and labels of real video routers when you
+apply changes or load presets and apply them. A routing change takes effect immediately and
+can interrupt signals that are on air or being recorded. Presets made on a different router,
+or edited by hand, may not match your system. You are solely responsible for testing the
+software with your own system before any broadcast or event, for checking every change
+before you apply it, for protecting critical outputs, and for keeping another way to
+control your router without this software.
+
+HOLD HARMLESS. By using the software you agree to defend, indemnify and hold harmless
+Luma Detroit and its owners, developers and contributors from and against any claims,
+damages, losses, liabilities, costs and expenses (including reasonable legal fees) arising
+from your use or misuse of the software, or from your breach of these terms.
+
+NOT AFFILIATED. VideoHub Snapshot is an independent project. It is not made, endorsed,
+supported or approved by Blackmagic Design Pty Ltd or any other manufacturer. Blackmagic
+Design, Videohub, Smart Videohub and other product names are trademarks of Blackmagic
+Design Pty Ltd. They are used here only to describe compatibility. Using this software may
+affect manufacturer warranty or support for your equipment.
+
+DONATIONS. Donations are voluntary gifts. They do not buy a license, support, updates or
+any warranty, and they do not change these terms.
+
+If any part of these terms cannot be enforced, the rest still applies. If you do not agree
+with these terms, do not use the software.
